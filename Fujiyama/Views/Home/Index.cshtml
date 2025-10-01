@@ -1,0 +1,144 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<div id="carouselExampleCaptions" class="carousel slide">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="img/carrosel1.webp" class="d-block w-100 h-25" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="img/carrosel2.jpg" class="d-block w-100 h-25" alt="...">
+
+        </div>
+        <div class="carousel-item">
+            <img src="img/carrosel3.webp" class="d-block w-100 h-25" alt="...">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+<div class="text-center mt-4">
+    <h1 class="display-4">Fujiyama Produtos Orientais</h1>
+    <p>A melhor loja do multi-verso!</p>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4 my-5">
+    <div class="col">
+        <div class="card">
+            <img src="~/img/entrega.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Entrega no mesmo dia!</h5>
+                <p class="card-text">ⓘDisponível apenas para a grande São Paulo</p>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card ">
+            <img src="img/avaliacao.png" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">+10.000 Avaliações positivas</h5>
+                <p class="card-text">Abertos na shopee desde de 2022</p>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+            <img src="img/seguidores.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">56.000 Seguidores</h5>
+                <p class="card-text">+56.000 Seguidores combinados entre as redes.</p>
+            </div>
+        </div>
+    </div>
+</div>
+<hr />
+<div class="produtos">
+    <h2 class="text-center fw-bold py-5">Nossos Produtos:</h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4 my-5">
+        <div class="col">
+            <div class="card" ">
+                <img src="..." class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Kits</h5>
+                    <p class="card-text">Kits para o preparo de sushis!</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card">
+                <img src="..." class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Doces</h5>
+                    <p class="card-text">Doces asiáticos para adoçar sua vida!.</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card">
+                <img src="..." class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Salgadinhos</h5>
+                    <p class="card-text">Desde o salgadinho mais picante do mundo ao mais azedo</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="faq">
+    <h2 class="text-center fw-bold py-5">Perguntas frequentes</h2>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                    O frete é grátis?
+                </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <strong>Sim</strong>, o frete é grátis para São Paulo e Região.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  Aceita devolução?  
+                </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <strong>Sim</strong>, se você precisar devolver um produto, fique tranquilo! Aceitamos devoluções em até 7 dias após o recebimento, desde que o item esteja sem uso, com etiqueta e na embalagem original. Para iniciar o processo, entre em contato com nosso atendimento informando o número do pedido e o motivo da devolução. Após a análise, enviaremos as instruções para o envio. Produtos danificados ou com defeito também podem ser devolvidos dentro desse prazo. Nossa missão é garantir sua satisfação com cada compra feita em nossa loja de produtos orientais.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    Entrega em que região?
+                </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <strong>Todas!</strong> Por meio de nossos parceiros de logística entregamos em qualquer região do Brasil em até 2 semanas desde o preparo do pedido. Caso haja algum problema no envio por favor contate nosso <a href="#">suporte</a> e resolveremos o mais rápido possivel.
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
