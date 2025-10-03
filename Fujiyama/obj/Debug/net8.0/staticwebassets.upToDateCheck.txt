@@ -4,7 +4,14 @@ wwwroot\img\avaliacao.png
 wwwroot\img\carrosel1.webp
 wwwroot\img\carrosel2.jpg
 wwwroot\img\carrosel3.webp
+wwwroot\img\cliente1.jpg
+wwwroot\img\cliente1.webp
+wwwroot\img\cliente2.jpg
+wwwroot\img\cliente3.jpg
+wwwroot\img\doce.webp
 wwwroot\img\entrega.webp
+wwwroot\img\kit.webp
+wwwroot\img\salgadinho.webp
 wwwroot\img\seguidores.webp
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css

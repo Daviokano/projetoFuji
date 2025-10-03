@@ -110,3 +110,4 @@ C:\Users\2ds\Downloads\Fujiyama\Fujiyama\Fujiyama\obj\Debug\net8.0\refint\Fujiya
 C:\Users\2ds\Downloads\Fujiyama\Fujiyama\Fujiyama\obj\Debug\net8.0\Fujiyama.pdb
 C:\Users\2ds\Downloads\Fujiyama\Fujiyama\Fujiyama\obj\Debug\net8.0\Fujiyama.genruntimeconfig.cache
 C:\Users\2ds\Downloads\Fujiyama\Fujiyama\Fujiyama\obj\Debug\net8.0\ref\Fujiyama.dll
+C:\Users\2ds\Downloads\Fujiyama\Fujiyama\Fujiyama\obj\Debug\net8.0\Fujiyama.sourcelink.json
