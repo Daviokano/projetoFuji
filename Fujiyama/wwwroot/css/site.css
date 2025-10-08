@@ -33,3 +33,19 @@ body {
     height: 350px;
     background-color: grey
 }
+.navbar{
+    height: 10vh;
+}
+.navItens{
+    height: 5vh;
+}
+.divFuji{
+    height: 50px;
+}
+.cardInfo{
+    width: 400px;
+}
+.cardImagem{
+    height: 200px;
+    width: 75%;   
+}
