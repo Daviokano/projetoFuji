@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Fujiyama")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4fe973bfaca469d2d4507e0e06c456a001bd22a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+912a295539ea7ad1df57f9a62f4567d31bda4e8e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Fujiyama")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Fujiyama")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

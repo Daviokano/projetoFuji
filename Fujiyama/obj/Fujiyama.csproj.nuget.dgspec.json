@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\2ds\\Downloads\\Fujiyama\\Fujiyama\\Fujiyama\\Fujiyama.csproj": {}
+    "C:\\Users\\2ds\\Downloads\\projetoFuji\\Fujiyama\\Fujiyama.csproj": {}
   },
   "projects": {
-    "C:\\Users\\2ds\\Downloads\\Fujiyama\\Fujiyama\\Fujiyama\\Fujiyama.csproj": {
+    "C:\\Users\\2ds\\Downloads\\projetoFuji\\Fujiyama\\Fujiyama.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\2ds\\Downloads\\Fujiyama\\Fujiyama\\Fujiyama\\Fujiyama.csproj",
+        "projectUniqueName": "C:\\Users\\2ds\\Downloads\\projetoFuji\\Fujiyama\\Fujiyama.csproj",
         "projectName": "Fujiyama",
-        "projectPath": "C:\\Users\\2ds\\Downloads\\Fujiyama\\Fujiyama\\Fujiyama\\Fujiyama.csproj",
+        "projectPath": "C:\\Users\\2ds\\Downloads\\projetoFuji\\Fujiyama\\Fujiyama.csproj",
         "packagesPath": "C:\\Users\\2ds\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\2ds\\Downloads\\Fujiyama\\Fujiyama\\Fujiyama\\obj\\",
+        "outputPath": "C:\\Users\\2ds\\Downloads\\projetoFuji\\Fujiyama\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -45,12 +45,16 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "9.0.200"
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
             "MySql.Data": {
               "target": "Package",
               "version": "[9.4.0, )"
@@ -75,7 +79,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

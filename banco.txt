@@ -1,0 +1,23 @@
+CREATE DATABASE dbFujiyama;
+USE dbFujiyama;
+
+CREATE TABLE tbFornecedor(
+	CNPJ char(14) PRIMARY KEY,
+    nome varchar(100) NOT NULL,
+    endereco varchar(200),
+    telefone decimal(11,0),
+    email varchar(100)
+);
+
+CREATE TABLE tbProduto(
+	Codigo_de_Barras decimal(13,0),
+    Preco decimal(8,2) NOT NULL,
+	Custo decimal(8,2) NOT NULL,
+    Nome varchar(150) NOT NULL,
+    Pais_de_origem varchar(50),
+    Data_de_Validade date,
+    Descricao varchar(200),
+    Qtd int,
+    Fornecedor char(14),
+    FOREIGN KEY (Fornecedor) REFERENCES tbFornecedor(CNPJ)
+);	
